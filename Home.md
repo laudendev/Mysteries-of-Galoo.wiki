@@ -35,4 +35,4 @@ Here I will discuss what each file of the repo will contain
 
 After reading this clone or download a zip copy of the game and run the main.py file to play 
 
-
+*This game is not complete is currently still in development there will be bugs*
