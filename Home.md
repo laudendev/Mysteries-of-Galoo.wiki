@@ -31,7 +31,7 @@ Here I will discuss what each file of the repo will contain
 
 **weapon.py** - This file is the weapon, armor and amulet class this file creates all the objects for equipment
 
-
+**save.py** - This file handles storing objects in files using pickle module
 
 After reading this clone or download a zip copy of the game and run the main.py file to play 
 
